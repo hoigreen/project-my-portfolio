@@ -19,7 +19,10 @@ export const publications: Publication[] = [
     abstract:
       'Stable, human-interpretable explanations are essential for trustworthy credit-scoring systems that satisfy regulatory oversight and empower loan officers to make accountable decisions, yet AUC alone ignores asymmetric lending losses and explanation reliability. This paper proposes a multi-objective framework jointly assessing discrimination (ROC-AUC), expected decision cost at a cost-optimal threshold t*, and global SHAP explanation stability for Logistic Regression, Random Forest, XGBoost, and LightGBM. Experiments are conducted on the Home Credit Default Risk benchmark (approximately 307,000 records, 8% default rate), ensuring full reproducibility. Explanation stability is quantified via a 50-iteration bootstrap protocol over 1,225 pairwise comparisons, measuring Jaccard@k and Spearman ρ on SHAP feature rankings. Cost is evaluated with a normalized asymmetric matrix using a C_FN to C_FP ratio of 5 to 1, where approving a client with payment difficulties is the costly false negative. XGBoost achieves the highest ROC-AUC (0.7573), while LightGBM yields the lowest expected cost (0.3374) and the best equal-weight composite score. Shifting from the 0.5 cutoff to t* reduces expected cost by 11.8–15.5%. Explanation stability does not follow the white-box versus black-box ordering: Random Forest is most stable by Jaccard@5 and Spearman ρ, whereas Logistic Regression is least stable in the one-hot encoded feature space. NSGA-II-style non-dominated sorting places XGBoost, LightGBM, and Random Forest on the three-objective Pareto front; a weighted scoring function then supports institution-specific model selection.',
     keywords: ['Credit scoring', 'Probability of Default', 'Explainable AI', 'Cost-sensitive learning', 'SHAP stability'],
-    links: [{ label: 'Code', href: 'https://github.com/hoigreen/credit-scoring-xai-repro' }],
+    links: [
+      { label: 'PDF (accepted manuscript)', href: '/papers/truong2026multiobjective-accepted.pdf' },
+      { label: 'Code', href: 'https://github.com/hoigreen/credit-scoring-xai-repro' },
+    ],
     bibtex: `@inproceedings{truong2026multiobjective,
   author    = {Truong, Quoc Hoi and Nguyen, Xuan Phi and Do, Tri Nhut},
   title     = {Multi-Objective Evaluation of Explainable Credit Scoring Models:
