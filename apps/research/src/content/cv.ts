@@ -5,9 +5,8 @@ export const education: EducationEntry[] = [
     institution: 'University of Information Technology (UIT), VNU-HCM',
     location: 'Ho Chi Minh City, Vietnam',
     degree: 'Master of Science in Information Technology',
-    period: { from: '12/2024', to: 'expected 12/2026' },
+    period: { from: '12/2024', to: '12/2026' },
     details: [
-      'Current CGPA: 8.24/10.',
       'Thesis: Explainable Machine Learning for Cost Optimization in Bank Credit Scoring Models. Supervisors: Dr. Tri Nhut Do and Dr. Xuan Phi Nguyen.',
       'Focus: applied AI, explainable and cost-sensitive machine learning, data mining.',
     ],
@@ -89,5 +88,5 @@ export const honors = ['Academic Incentive Scholarship, University of Transport 
 
 export const languages = [
   { name: 'Vietnamese', level: 'Native' },
-  { name: 'English', level: 'Upper-intermediate (B2)' },
+  { name: 'English', level: 'IELTS 6.5 overall (Reading 8.5)' },
 ];

@@ -3,6 +3,11 @@ import type { NewsItem } from './types';
 /** Newest first. */
 export const news: NewsItem[] = [
   {
+    date: 'Dec 2026',
+    text: 'Defended my M.Sc. thesis on explainable machine learning for cost optimization in bank credit scoring, and completed the M.Sc. at UIT.',
+    href: '/research',
+  },
+  {
     date: 'Nov 2026',
     text: 'Our paper on multi-objective evaluation of explainable credit-scoring models was accepted for oral presentation at SIMC 2026.',
     href: '/publications',
