@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "title": "Portfolio của HoiGreen",
+    "description": "Portfolio của Trương Quốc Hội (HoiGreen), lập trình viên web Fullstack xây dựng các trải nghiệm web nhanh và liền mạch với React, Next.js và Node.js."
+  },
+  "common": {
+    "name": "Trương Quốc Hội",
+    "present": "nay",
+    "logoAlt": "Logo trang portfolio của tớ",
+    "portraitAlt": "Ảnh chân dung Trương Quốc Hội"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "cv": "CV của tớ",
+    "projects": "Dự án cá nhân",
+    "contact": "Liên hệ",
+    "openMenu": "Mở menu",
+    "menu": "Menu điều hướng"
+  },
+  "localeSwitcher": {
+    "label": "Đổi ngôn ngữ",
+    "en": "English",
+    "vi": "Tiếng Việt"
+  },
+  "theme": {
+    "toggle": "Bật/tắt chế độ tối"
+  },
+  "hero": {
+    "position": "Lập trình viên Full-stack",
+    "title": "Xin chào, tớ là Trương Quốc Hội.",
+    "description": "Xin chào và chào mừng đến với trang portfolio của tớ! Tớ là Lập trình viên website Fullstack. Tớ có kinh nghiệm làm việc ở cả vị trí Frontend và Backend, tớ chuyên tạo ra trải nghiệm người dùng liền mạch và hấp dẫn, đồng thời xây dựng các chức năng làm cho website sống động và mang lại trải nghiệm trên cả tuyệt vời.",
+    "contact": "Liên hệ với tớ ngay",
+    "cv": "Tải xuống CV của tớ",
+    "experience": "Năm kinh nghiệm",
+    "projects": "Dự án",
+    "scrollDown": "Cuộn xuống"
+  },
+  "about": {
+    "title": "Về tớ",
+    "tabs": {
+      "personal": "Thông tin cá nhân",
+      "qualifications": "Thông tin chuyên môn",
+      "skills": "Thông tin kỹ năng"
+    },
+    "personal": {
+      "title": "Giới thiệu bản thân tớ",
+      "description": "Tớ chuyên tạo trang web trực quan với công nghệ tiên tiến, xây dựng các chức năng tuyệt vời để mang lại trải nghiệm năng động và hấp dẫn cho người dùng.",
+      "honors": "Giải thưởng & Danh hiệu",
+      "languages": "Ngoại ngữ",
+      "certifications": "Chứng chỉ"
+    },
+    "qualifications": {
+      "title": "Hành trình tuyệt vời của tớ",
+      "education": "Quá trình học tập",
+      "experience": "Kinh nghiệm làm việc"
+    },
+    "skills": {
+      "title": "Kỹ năng của tớ"
+    }
+  },
+  "roles": {
+    "title": "Vai trò",
+    "description": "Tất cả vai trò tớ đã tham gia với nhiệt huyết và đam mê."
+  },
+  "featured": {
+    "title": "Dự án nổi bật",
+    "description": "Xây dựng các giải pháp web sáng tạo với các công nghệ frontend và backend tuyệt vời. Nâng tầm dự án bằng các chức năng tuyệt vời để nâng cao trải nghiệm cho người dùng.",
+    "all": "Tất cả dự án"
+  },
+  "cta": {
+    "title": "Sẵn sàng nâng cao trải nghiệm của bạn cùng tớ?",
+    "description": "Hãy cộng tác để tìm ra các giải pháp phần mềm sáng tạo mang lại kết quả. Cho dù bạn đang nghĩ đến một dự án cụ thể hay chỉ muốn khám phá các khả năng, tớ luôn sẵn sàng trợ giúp. Hãy liên hệ với tớ để bắt đầu cuộc trò chuyện nhé.",
+    "button": "Liên hệ với tớ ngay"
+  },
+  "projects": {
+    "title": "Dự án của tớ",
+    "all": "Tất cả dự án",
+    "live": "Mở trang web {name}",
+    "source": "Mở mã nguồn {name}"
+  },
+  "cv": {
+    "title": "CV của tớ",
+    "download": "Tải CV",
+    "loading": "Đang tải CV…",
+    "error": "Không thể hiển thị CV. Bạn vẫn có thể tải xuống bên dưới."
+  },
+  "contact": {
+    "title": "Liên hệ với tớ",
+    "hello": "Nói 'Xin chào' với tớ đi",
+    "heading": "Liên hệ vì công việc cùng tớ nào.",
+    "description": "Cảm ơn vì bạn đã đến. Tớ rất vui vì bạn ghé thăm. Nếu bạn có điều gì muốn chia sẻ, đề xuất hoặc chỉ đơn giản là muốn trò chuyện, hãy liên lạc với tớ qua những cách sau:",
+    "form": {
+      "title": "Liên hệ với tớ qua biểu mẫu",
+      "name": "Điền vào tên của bạn ...",
+      "email": "Điền vào địa chỉ email ...",
+      "message": "Thông điệp của bạn ...",
+      "submit": "Gửi cho tớ",
+      "sending": "Đang gửi…",
+      "success": "Cảm ơn tin nhắn của bạn! Tớ sẽ phản hồi sớm nhé.",
+      "error": "Đã có lỗi xảy ra. Vui lòng thử lại hoặc gửi email trực tiếp cho tớ."
+    }
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "description": "Trang bạn tìm không tồn tại hoặc đã được di chuyển.",
+    "back": "Về trang chủ"
+  }
+}

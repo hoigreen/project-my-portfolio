@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "title": "HoiGreen's Portfolio",
+    "description": "Portfolio of Truong Quoc Hoi (HoiGreen), a fullstack web developer building fast, seamless web experiences with React, Next.js and Node.js."
+  },
+  "common": {
+    "name": "Truong Quoc Hoi",
+    "present": "now",
+    "logoAlt": "HoiGreen portfolio logo",
+    "portraitAlt": "Portrait of Truong Quoc Hoi"
+  },
+  "nav": {
+    "home": "Home",
+    "cv": "My CV",
+    "projects": "My Projects",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "menu": "Navigation menu"
+  },
+  "localeSwitcher": {
+    "label": "Change language",
+    "en": "English",
+    "vi": "Tiếng Việt"
+  },
+  "theme": {
+    "toggle": "Toggle dark mode"
+  },
+  "hero": {
+    "position": "Fullstack Web Developer",
+    "title": "Hello, my name is Truong Quoc Hoi",
+    "description": "Hello and welcome to my portfolio! I'm a Fullstack Web Developer. Proficient in both front-end and back-end technologies, I specialize in creating seamless and engaging user experiences.",
+    "contact": "Contact for work",
+    "cv": "Get My CV",
+    "experience": "Year Of Experience",
+    "projects": "Projects",
+    "scrollDown": "Scroll down"
+  },
+  "about": {
+    "title": "About me",
+    "tabs": {
+      "personal": "Personal Information",
+      "qualifications": "Qualification Information",
+      "skills": "Skills Information"
+    },
+    "personal": {
+      "title": "Let me introduce myself",
+      "description": "I specialize in creating intuitive websites with cutting-edge technology, building great functionalities to deliver a dynamic and engaging user experience.",
+      "honors": "Honors & Awards",
+      "languages": "Language Skills",
+      "certifications": "Certifications"
+    },
+    "qualifications": {
+      "title": "My Beauty Journey",
+      "education": "Education",
+      "experience": "Experience"
+    },
+    "skills": {
+      "title": "My Skills"
+    }
+  },
+  "roles": {
+    "title": "My Roles",
+    "description": "All roles I have been involved in with ambition and passion."
+  },
+  "featured": {
+    "title": "Projects Featured",
+    "description": "Crafting innovative web solutions with amazing frontend and backend technologies. Elevating projects with unique features.",
+    "all": "All my projects"
+  },
+  "cta": {
+    "title": "Ready to elevate your digital experience?",
+    "description": "Let's collaborate on innovative software solutions that drive results. Whether you have a specific project in mind or just want to explore the possibilities, I'm here to help. Contact me to start the conversation.",
+    "button": "Contact me for work"
+  },
+  "projects": {
+    "title": "My Projects",
+    "all": "All Projects",
+    "live": "Open {name} website",
+    "source": "Open {name} source code"
+  },
+  "cv": {
+    "title": "My CV",
+    "download": "Download my CV",
+    "loading": "Loading CV…",
+    "error": "The CV could not be displayed. You can still download it below."
+  },
+  "contact": {
+    "title": "Contact me",
+    "hello": "Say Hello with me",
+    "heading": "Contact with me for work together.",
+    "description": "Thanks for stopping by. If you have something to share, suggest, or just want to chat, feel free to get in touch with me through the following:",
+    "form": {
+      "title": "Contact Form",
+      "name": "Input your name ...",
+      "email": "Input your email address ...",
+      "message": "Input your message ...",
+      "submit": "Send to me",
+      "sending": "Sending…",
+      "success": "Thanks for your message! I'll get back to you soon.",
+      "error": "Something went wrong. Please try again or email me directly."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "back": "Back to home"
+  }
+}
