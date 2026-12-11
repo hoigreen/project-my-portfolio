@@ -1,0 +1,132 @@
+/* Shared theme structure for every site. Each app imports `tailwindcss` and `tw-animate-css` first, then this file, then defines its palette. */
+
+/* Let Tailwind find the class names used by the shared components. */
+@source './';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Colours are NOT defined here: each app owns its palette in `src/app/globals.css`.
+ * An app must set every variable below on `:root` (light) and `.dark`:
+ *   --background --foreground --card --card-foreground --popover --popover-foreground
+ *   --primary --primary-foreground --secondary --secondary-foreground --muted --muted-foreground
+ *   --accent --accent-foreground --destructive --destructive-foreground --border --input --ring
+ *   --surface  (soft brand-tinted section background: footer, CTA, project cards)
+ *   --header   (header background before the page is scrolled)
+ */
+:root {
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-surface: var(--surface);
+  --color-header: var(--header);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --font-sans: var(--font-playpen-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Same behaviour as the v3 `container` config: centred, 2rem padding, capped at 1400px. */
+@utility container {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 2rem;
+
+  @media (width >= 640px) {
+    max-width: 640px;
+  }
+  @media (width >= 768px) {
+    max-width: 768px;
+  }
+  @media (width >= 1024px) {
+    max-width: 1024px;
+  }
+  @media (width >= 1400px) {
+    max-width: 1400px;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-border);
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    --swiper-theme-color: var(--primary);
+    --swiper-pagination-bullet-inactive-color: var(--muted-foreground);
+  }
+
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .h1 {
+    @apply text-6xl leading-[60px] font-bold tracking-[-2px] xl:text-[72px] xl:leading-[80px];
+  }
+
+  .h2 {
+    @apply text-4xl font-bold;
+  }
+
+  .h3 {
+    @apply text-3xl font-bold;
+  }
+
+  .h4 {
+    @apply text-xl font-semibold;
+  }
+
+  .subtitle {
+    @apply text-muted-foreground mb-8 text-lg font-light;
+  }
+
+  .section-title {
+    @apply relative flex w-max max-w-full items-center justify-between gap-x-3 text-4xl font-bold;
+
+    &::before {
+      content: '';
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      background: url(/dots-light.svg) center no-repeat;
+    }
+
+    &:where(.dark *)::before {
+      background-image: url(/dots-dark.svg);
+    }
+  }
+}

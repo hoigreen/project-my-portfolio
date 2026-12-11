@@ -1,0 +1,21 @@
+'use client';
+
+import { usePathname } from 'next/navigation';
+import { SocialLinks } from '../shared/social-links';
+import { cn } from '../../lib/utils';
+
+export function SiteFooter() {
+  const pathname = usePathname();
+
+  return (
+    <footer className={cn('pt-24 pb-6', pathname !== '/' && 'bg-surface')}>
+      <div className="container flex flex-col items-center gap-y-12">
+        <SocialLinks
+          className="gap-x-6"
+          iconClassName="text-primary text-xl transition-all hover:text-gray-700 dark:hover:text-white"
+        />
+        <p className="text-muted-foreground">HoiGreen - Truong Quoc Hoi</p>
+      </div>
+    </footer>
+  );
+}
