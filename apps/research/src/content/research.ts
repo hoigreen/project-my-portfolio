@@ -1,59 +1,42 @@
-/** Research page content. Figures come from the SIMC 2026 camera-ready paper and the M.Sc. thesis. */
+/** Research overview. Claims follow the final M.Sc. thesis (24 Nov 2026) and the SIMC 2026 paper. */
+
+export const researchIntro =
+  'I study how credit-risk models should be evaluated and chosen when predictive accuracy, asymmetric financial cost and the stability of explanations pull in different directions.';
+
+export const overview = [
+  'Machine-learning models for credit risk are usually compared by how well they rank borrowers, for example by ROC-AUC. A lending decision is different: approving a borrower who later defaults costs far more than turning away a sound one, and the explanations given to auditors and loan officers are only useful if they do not change whenever the model is retrained on slightly different data. My research asks how to evaluate and select models when discrimination, financial cost and explanation stability have to be weighed together.',
+  'In my M.Sc. thesis and SIMC 2026 paper, I built a framework that measures all three for each candidate model. It uses expected cost at a decision threshold tuned to an asymmetric cost matrix, and the agreement of SHAP feature rankings across bootstrap refits. Pareto analysis then removes dominated models, and a weighted score reflects an institution’s priorities. On the Home Credit benchmark, moving the threshold reduced expected cost by more than the gap between the best and the worst model. On both benchmarks, explanation stability did not follow the usual white-box versus black-box order, and no model was best on every objective, so the right choice depends on the lender’s risk appetite.',
+] as const;
 
 export const thesis = {
   title: 'Explainable Machine Learning for Cost Optimization in Bank Credit Scoring Models',
-  titleNative: 'Học máy giải thích được để tối ưu hóa chi phí trong mô hình chấm điểm tín dụng tại ngân hàng',
-  degree: 'M.Sc. thesis',
-  institution: 'University of Information Technology, VNU-HCM',
-  year: 2026,
-  supervisors: ['Dr. Tri Nhut Do', 'Dr. Xuan Phi Nguyen'],
-  summary:
-    'Credit-scoring models are usually judged by symmetric metrics such as ROC-AUC, even though bank losses are asymmetric: approving a borrower who later defaults costs far more than rejecting a sound one. Post-hoc explanations can also shift under small changes in the data, which weakens their value for model oversight. The thesis proposes a multi-objective evaluation framework that links these concerns and supports model choice when no single model is best on every objective.',
-  axes: [
-    {
-      title: 'Discrimination',
-      description: 'ROC-AUC, PR-AUC and the KS statistic on a held-out test set.',
-    },
-    {
-      title: 'Expected cost',
-      description:
-        'Expected cost at a cost-optimal threshold t*, with an asymmetric cost ratio C_FN : C_FP = 5 : 1 and a sensitivity sweep from 3 : 1 to 10 : 1.',
-    },
-    {
-      title: 'Explanation stability',
-      description:
-        'Agreement of global SHAP rankings across 50 bootstrap refits (1,225 pairs), measured with Jaccard@k and Spearman ρ.',
-    },
-  ],
-  setup:
-    'Logistic Regression, Random Forest, XGBoost and LightGBM are compared on the Home Credit Default Risk benchmark (307,511 applications, about 8% default rate) and the UCI German Credit dataset (1,000 applications). NSGA-II non-dominated sorting identifies the Pareto front, and a weighted composite score selects a model according to an institution’s risk appetite.',
-  findings: [
-    'Replacing the default 0.5 cut-off with the cost-optimal threshold lowers expected cost by 11.8–15.5% on Home Credit.',
-    'XGBoost has the highest ROC-AUC (0.7573), while LightGBM has the lowest expected cost (0.3374) and the best equal-weight composite score.',
-    'Explanation stability does not follow the white-box versus black-box order: Random Forest gives the most stable SHAP rankings, and Logistic Regression the least stable in the one-hot encoded feature space.',
-    'XGBoost, LightGBM and Random Forest form the three-objective Pareto front; shifting the weights towards stability moves the recommendation from LightGBM to Random Forest.',
-  ],
+  meta: 'M.Sc. thesis, University of Information Technology, VNU-HCM, defended December 2026. Supervisors: Dr. Tri Nhut Do and Dr. Xuan Phi Nguyen. Results in press in the SIMC 2026 proceedings (Springer LNEE).',
   links: [
     { label: 'Paper (SIMC 2026)', href: '/publications' },
     { label: 'Reproduction code', href: 'https://github.com/hoigreen/credit-scoring-xai-repro' },
   ],
 } as const;
 
-/** Directions for doctoral research, building on the thesis. */
+/** Next directions: broader themes that grow out of the thesis (Chapter 6) and my research interests. */
 export const directions = [
   {
-    title: 'Uncertainty-aware explanations',
+    title: 'Trustworthy explanations',
     description:
-      'Post-hoc explainers report feature attributions as fixed numbers, yet the thesis shows that these rankings move under data perturbation. I want to represent attributions with interval-valued, evidential belief structures, so that a decision system can quantify vagueness and conflict among explanations instead of hiding it.',
+      'Explanations that hold up when data and models change: measuring their stability and uncertainty, from global feature rankings down to the reasons given for an individual decision.',
   },
   {
-    title: 'Multi-criteria decision making under uncertainty',
+    title: 'Decision-aware machine learning',
     description:
-      'Formulating credit assessment as a multi-criteria decision problem in which predictive accuracy, expected financial cost and explanation stability are optimised together, with explicit stability constraints during training rather than checked only after it.',
+      'Learning and evaluating models by the real consequences of their decisions, using calibrated risk estimates, instance-dependent costs and decision rules that reflect what errors actually cost.',
   },
   {
-    title: 'From framework to deployable decision engines',
+    title: 'Reliability under change',
     description:
-      'Validating these models on large public credit datasets and in streaming settings, drawing on my experience building data-intensive systems, so that explanations stay reliable and auditable in production.',
+      'Studying how performance, cost and explanations behave under distribution shift and repeated retraining, with out-of-time evaluation and monitoring that make long-term behaviour visible.',
+  },
+  {
+    title: 'Responsible model selection',
+    description:
+      'Choosing among models when accuracy, cost, stability, fairness, calibration and latency conflict, through transparent multi-objective methods that apply to credit risk and other high-stakes tabular domains.',
   },
 ] as const;

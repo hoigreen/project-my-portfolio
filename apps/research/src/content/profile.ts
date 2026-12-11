@@ -7,8 +7,10 @@ export const profile = {
   status: 'Prospective Ph.D. student',
   affiliation: 'M.Sc. in Information Technology (2026), University of Information Technology (UIT), VNU-HCM',
   location: 'Ho Chi Minh City, Vietnam',
-  /** Academic address, as used in publications. */
-  email: 'hoitq.19@grad.uit.edu.vn',
+  /** Primary, long-term address. */
+  email: 'hoi.truongquoc107@gmail.com',
+  /** University address, as used in publications. */
+  academicEmail: 'hoitq.19@grad.uit.edu.vn',
   photo: '/images/profile.jpg',
   orcid: '0009-0007-6274-5007',
   /**
@@ -23,7 +25,7 @@ export const profile = {
   ] satisfies ExternalLink[],
   bio: [
     'I hold an M.Sc. in Information Technology from the University of Information Technology (UIT), Vietnam National University Ho Chi Minh City (2026), and I am a prospective Ph.D. student. My research studies how machine-learning models for credit risk can be evaluated and selected when predictive accuracy, asymmetric financial cost and the reliability of explanations pull in different directions.',
-    'My master’s thesis proposes a multi-objective evaluation framework that scores credit-scoring models on discrimination (ROC-AUC), expected cost at a cost-optimal threshold, and the stability of SHAP explanations under bootstrap resampling, and then selects models from the Pareto front according to an institution’s risk appetite. The first results were accepted for oral presentation at SIMC 2026.',
+    'My master’s thesis proposes a multi-objective evaluation framework that scores credit-scoring models on discrimination (ROC-AUC), expected cost at a cost-optimal threshold, and the stability of SHAP explanations under bootstrap resampling, and then selects models from the Pareto front according to an institution’s risk appetite. The first results are in press in the SIMC 2026 proceedings (Springer LNEE).',
     'Before and alongside my research, I have worked as a software engineer on data-intensive systems — event-driven IoT telemetry, time-series pipelines and LLM-based workflows — which shapes my interest in explainable models that can be deployed and audited in real decision pipelines.',
   ],
   interests: [

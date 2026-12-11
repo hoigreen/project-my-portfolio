@@ -11,19 +11,21 @@ const icons: Record<string, IconType> = {
   LinkedIn: RiLinkedinBoxFill,
 };
 
-/** Email plus the academic/social profiles, as icon + label links. */
+/** Personal and university email plus the academic/social profiles, as icon + label links. */
 export function ProfileLinks({ className }: { className?: string }) {
   const linkClassName =
     'text-muted-foreground hover:text-primary inline-flex items-center gap-1.5 text-sm transition-colors';
 
   return (
     <ul className={cn('flex flex-wrap items-center gap-x-5 gap-y-2', className)}>
-      <li>
-        <a href={`mailto:${profile.email}`} className={linkClassName}>
-          <Mail className="size-4" aria-hidden />
-          {profile.email}
-        </a>
-      </li>
+      {[profile.email, profile.academicEmail].map((email) => (
+        <li key={email}>
+          <a href={`mailto:${email}`} className={linkClassName}>
+            <Mail className="size-4" aria-hidden />
+            {email}
+          </a>
+        </li>
+      ))}
       {profile.links.map(({ label, href }) => {
         const Icon = icons[label];
         return (

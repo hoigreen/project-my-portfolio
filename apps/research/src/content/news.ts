@@ -9,8 +9,17 @@ export const news: NewsItem[] = [
   },
   {
     date: 'Nov 2026',
-    text: 'Our paper on multi-objective evaluation of explainable credit-scoring models was accepted for oral presentation at SIMC 2026.',
+    text: 'Presented our paper on multi-objective evaluation of explainable credit-scoring models at SIMC 2026 (10–11 November).',
     href: '/publications',
+  },
+  {
+    date: 'Aug 2026',
+    text: 'Our paper on multi-objective evaluation of explainable credit-scoring models was accepted at SIMC 2026 for publication in Springer LNEE.',
+    href: '/publications',
+  },
+  {
+    date: 'Apr 2026',
+    text: 'Earned the Google certificate “Crash Course on Python” (Coursera).',
   },
   {
     date: 'Mar 2026',
