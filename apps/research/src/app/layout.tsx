@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Playpen_Sans } from 'next/font/google';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { ThemeProvider } from 'next-themes';
 import NextTopLoader from 'nextjs-toploader';
 import type { ReactNode } from 'react';
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <SiteFooter />
           <ScrollProgress />
         </ThemeProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
