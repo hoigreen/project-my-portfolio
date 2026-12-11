@@ -12,6 +12,7 @@
   "dependencies": {
     "@hoigreen/content": "workspace:*",
     "@hoigreen/ui": "workspace:*",
+    "@vercel/speed-insights": "^2.1.1",
     "lucide-react": "^1.89.0",
     "motion": "^15.0.2",
     "next": "16.5.1",
