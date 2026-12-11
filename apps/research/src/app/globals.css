@@ -2,51 +2,60 @@
 @import 'tw-animate-css';
 @import '@hoigreen/ui/styles.css';
 
-/* Research site palette. Shared components only use these tokens, so changing them restyles the whole site. */
+/* Research site typography: Inter for text, Source Serif 4 for headings (fonts loaded in layout.tsx). */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), ui-serif, Georgia, serif;
+}
+
+/*
+ * Research site palette: ink blue. Shared components only use these tokens, so changing them restyles the whole site.
+ * Contrast (WCAG): primary on background 8.1:1 light / 6.7:1 dark; muted text 5.7:1 light / 7.7:1 dark.
+ */
 :root {
   --background: hsl(0 0% 100%);
-  --foreground: hsl(240 10% 3.9%);
+  --foreground: hsl(222 47% 11%);
   --card: hsl(0 0% 100%);
-  --card-foreground: hsl(240 10% 3.9%);
+  --card-foreground: hsl(222 47% 11%);
   --popover: hsl(0 0% 100%);
-  --popover-foreground: hsl(240 10% 3.9%);
-  --primary: hsl(142.1 76.2% 36.3%);
-  --primary-foreground: hsl(355.7 100% 97.3%);
-  --secondary: hsl(240 4.8% 95.9%);
-  --secondary-foreground: hsl(240 5.9% 10%);
-  --muted: hsl(240 4.8% 95.9%);
-  --muted-foreground: hsl(240 3.8% 46.1%);
-  --accent: hsl(240 4.8% 95.9%);
-  --accent-foreground: hsl(240 5.9% 10%);
-  --destructive: hsl(0 84.2% 60.2%);
+  --popover-foreground: hsl(222 47% 11%);
+  --primary: hsl(220 70% 38%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(220 30% 95%);
+  --secondary-foreground: hsl(222 47% 11%);
+  --muted: hsl(220 30% 95%);
+  --muted-foreground: hsl(220 12% 42%);
+  --accent: hsl(220 30% 95%);
+  --accent-foreground: hsl(222 47% 11%);
+  --destructive: hsl(0 72% 51%);
   --destructive-foreground: hsl(0 0% 98%);
-  --border: hsl(240 5.9% 90%);
-  --input: hsl(240 5.9% 90%);
-  --ring: hsl(142.1 76.2% 36.3%);
-  --surface: oklch(98.2% 0.018 155.826); /* Tailwind green-50 */
-  --header: #e6f3da;
+  --border: hsl(220 20% 89%);
+  --input: hsl(220 20% 89%);
+  --ring: hsl(220 70% 38%);
+  --surface: hsl(220 50% 97%);
+  --header: hsl(220 55% 94%);
 }
 
 .dark {
-  --background: hsl(20 14.3% 4.1%);
-  --foreground: hsl(0 0% 95%);
-  --card: hsl(24 9.8% 10%);
-  --card-foreground: hsl(0 0% 95%);
-  --popover: hsl(0 0% 9%);
-  --popover-foreground: hsl(0 0% 95%);
-  --primary: hsl(142.1 70.6% 45.3%);
-  --primary-foreground: hsl(144.9 80.4% 10%);
-  --secondary: hsl(240 3.7% 15.9%);
-  --secondary-foreground: hsl(0 0% 98%);
-  --muted: hsl(0 0% 15%);
-  --muted-foreground: hsl(240 5% 64.9%);
-  --accent: hsl(12 6.5% 15.1%);
-  --accent-foreground: hsl(0 0% 98%);
+  --background: hsl(222 47% 6%);
+  --foreground: hsl(214 32% 94%);
+  --card: hsl(222 40% 10%);
+  --card-foreground: hsl(214 32% 94%);
+  --popover: hsl(222 40% 9%);
+  --popover-foreground: hsl(214 32% 94%);
+  --primary: hsl(217 80% 66%);
+  --primary-foreground: hsl(222 47% 9%);
+  --secondary: hsl(222 30% 15%);
+  --secondary-foreground: hsl(214 32% 94%);
+  --muted: hsl(222 30% 15%);
+  --muted-foreground: hsl(217 15% 65%);
+  --accent: hsl(222 30% 14%);
+  --accent-foreground: hsl(214 32% 94%);
   --destructive: hsl(0 62.8% 30.6%);
   --destructive-foreground: hsl(0 85.7% 97.3%);
-  --border: hsl(240 3.7% 15.9%);
-  --input: hsl(240 3.7% 15.9%);
-  --ring: hsl(142.4 71.8% 29.2%);
-  --surface: var(--secondary);
+  --border: hsl(222 25% 18%);
+  --input: hsl(222 25% 18%);
+  --ring: hsl(217 70% 50%);
+  --surface: hsl(222 38% 10%);
   --header: transparent;
 }

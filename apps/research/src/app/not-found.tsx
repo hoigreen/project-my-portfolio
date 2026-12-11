@@ -1,17 +1,14 @@
 import Link from 'next/link';
-import { Button } from '@hoigreen/ui/components/ui/button';
 
 export default function NotFound() {
   return (
-    <section className="flex min-h-[60vh] items-center">
-      <div className="container flex flex-col items-center text-center">
-        <p className="text-primary mb-4 text-6xl font-bold">404</p>
-        <h1 className="h2 mb-4">Page not found</h1>
-        <p className="subtitle">The page you are looking for does not exist or has been moved.</p>
-        <Button asChild>
-          <Link href="/">Back to home</Link>
-        </Button>
-      </div>
+    <section className="py-24 text-center">
+      <p className="text-primary font-serif text-6xl font-semibold">404</p>
+      <h1 className="mt-4 font-serif text-2xl font-semibold">Page not found</h1>
+      <p className="text-muted-foreground mt-2">The page you are looking for does not exist or has moved.</p>
+      <Link href="/" className="text-primary mt-6 inline-block font-medium hover:underline">
+        Back to the home page
+      </Link>
     </section>
   );
 }

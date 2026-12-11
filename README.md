@@ -59,15 +59,27 @@ Shared packages ship TypeScript source; each app compiles them through `transpil
 
 ## Editing content
 
-- **Contact details, birthday, Formspree id**: `packages/content/src/person.ts`.
-- **Social links**: `packages/content/src/social.ts`.
-- **Site title and description**: `apps/<site>/src/content/site.ts`.
-- **Navigation**: `apps/<site>/src/content/navigation.ts`; add the page at `apps/<site>/src/app/<route>/page.tsx`.
-- **Status, CV path, hero stats**: `apps/<site>/src/content/profile.ts`.
-- **Projects, education, experience, skills, roles**: `apps/<site>/src/content/*.ts`.
-- **CV**: replace `apps/<site>/public/cv/CV_TruongQuocHoi.pdf` (path set in `profile.ts`).
+Both sites: **site title and description** in `apps/<site>/src/content/site.ts`; **navigation** in `apps/<site>/src/content/navigation.ts` (add the page at `apps/<site>/src/app/<route>/page.tsx`).
+
+Research site (`apps/research/src/content/`):
+
+- **Name, headline, bio, research interests, email, profile links, photo**: `profile.ts`. Set `cvPdf` to show the "Download PDF" button on `/cv`.
+- **Publications** (abstract, BibTeX, links; `selected: true` puts one on the home page): `publications.ts`.
+- **News** (newest first): `news.ts`.
+- **Thesis summary and research directions** (`/research`): `research.ts`.
+- **Education, experience, skills, certifications, honors, languages** (`/cv`): `cv.ts`.
+
+Engineering site:
+
+- **Contact details, birthday, Formspree id**: `packages/content/src/person.ts`; **social links**: `packages/content/src/social.ts`.
+- **Status, CV path, hero stats**: `apps/engineering/src/content/profile.ts`.
+- **Projects, education, experience, skills, roles**: `apps/engineering/src/content/*.ts`.
+- **CV**: replace `apps/engineering/public/cv/CV_TruongQuocHoi.pdf` (path set in `profile.ts`).
+
+Shared styling:
+
 - **Colour palette** (per site): the `:root` and `.dark` blocks in `apps/<site>/src/app/globals.css`. Each site must define every token listed at the top of `packages/ui/src/styles.css`, including `--surface` (footer, CTA, project cards) and `--header` (unscrolled header).
-- **Typography, radius, container, shared utilities**: `packages/ui/src/styles.css`.
+- **Typography, radius, container, shared utilities**: `packages/ui/src/styles.css`. The research site overrides the fonts (Inter, Source Serif 4) in its own `globals.css`.
 - **Images with baked-in colours** (decorative shapes, backgrounds) live in each app's `public/`, so a site can recolour them independently.
 
 ## Deployment (Vercel)
