@@ -25,7 +25,7 @@ export interface Publication {
   venueShort: string;
   year: number;
   type: 'conference' | 'journal' | 'preprint';
-  /** Publication status, e.g. "Accepted for oral presentation". */
+  /** Publication status, e.g. "In press". */
   status?: string;
   /** Extra line under the venue, e.g. where the proceedings will appear. */
   note?: string;

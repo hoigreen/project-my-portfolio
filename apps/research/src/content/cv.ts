@@ -28,7 +28,7 @@ export const experience: ExperienceEntry[] = [
     period: { from: '08/2025' },
     highlights: [
       'Built a Go microservice layer that ingests IoT fleet telemetry through edge gateways and supplies a carbon MRV platform with measured fuel-consumption data.',
-      'Designed low-latency gRPC services on PostgreSQL and TimescaleDB that derive fuel events from time-series vehicle activity for emissions accounting.',
+      'Designed low-latency gRPC services on PostgreSQL and TimescaleDB that derive fuel events and flag anomalies in time-series vehicle telemetry for emissions accounting.',
       'Developed Odoo 19 add-ons for emissions calculation, carbon-credit allocation and reporting workflows.',
     ],
   },
@@ -76,6 +76,12 @@ export const skills: SkillGroup[] = [
 ];
 
 export const certifications: Certification[] = [
+  {
+    name: 'Crash Course on Python',
+    issuer: 'Google (Coursera)',
+    date: '04/2026',
+    href: 'https://www.coursera.org/account/accomplishments/records/MEIIY97SLQNV',
+  },
   {
     name: 'Applications of AI for Anomaly Detection',
     issuer: 'NVIDIA Deep Learning Institute',
