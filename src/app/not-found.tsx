@@ -1,18 +1,15 @@
-import { useTranslations } from 'next-intl';
+import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Link } from '@/i18n/navigation';
 
 export default function NotFound() {
-  const t = useTranslations('notFound');
-
   return (
     <section className="flex min-h-[60vh] items-center">
       <div className="container flex flex-col items-center text-center">
         <p className="text-primary mb-4 text-6xl font-bold">404</p>
-        <h1 className="h2 mb-4">{t('title')}</h1>
-        <p className="subtitle">{t('description')}</p>
+        <h1 className="h2 mb-4">Page not found</h1>
+        <p className="subtitle">The page you are looking for does not exist or has been moved.</p>
         <Button asChild>
-          <Link href="/">{t('back')}</Link>
+          <Link href="/">Back to home</Link>
         </Button>
       </div>
     </section>

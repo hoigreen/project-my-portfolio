@@ -1,6 +1,6 @@
 export const navItems = [
-  { href: '/', key: 'home' },
-  { href: '/my-cv', key: 'cv' },
-  { href: '/projects', key: 'projects' },
-  { href: '/contact', key: 'contact' },
+  { href: '/', label: 'Home' },
+  { href: '/my-cv', label: 'My CV' },
+  { href: '/projects', label: 'My Projects' },
+  { href: '/contact', label: 'Contact' },
 ] as const;

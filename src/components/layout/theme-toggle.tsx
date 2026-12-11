@@ -2,18 +2,16 @@
 
 import { MoonIcon, SunIcon } from 'lucide-react';
 import { useTheme } from 'next-themes';
-import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/button';
 
 export function ThemeToggle() {
-  const t = useTranslations('theme');
   const { resolvedTheme, setTheme } = useTheme();
 
   return (
     <Button
       variant="ghost"
       size="icon"
-      aria-label={t('toggle')}
+      aria-label="Toggle dark mode"
       className="relative hover:bg-transparent"
       onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
     >

@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from 'react';
 import { cn } from '@/lib/utils';
-import { LocaleSwitcher } from './locale-switcher';
 import { Logo } from './logo';
 import { MainNav } from './main-nav';
 import { MobileNav } from './mobile-nav';
@@ -30,7 +29,6 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-x-4">
           <MainNav showIndicator className="hidden items-center gap-x-8 px-8 xl:flex" linkClassName="hover:text-primary" />
-          <LocaleSwitcher />
           <ThemeToggle />
           <div className="xl:hidden">
             <MobileNav />

@@ -1,38 +1,30 @@
 import { MailIcon, PhoneCall } from 'lucide-react';
 import type { Metadata } from 'next';
-import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ContactForm } from '@/components/contact/contact-form';
 import { profile } from '@/content/profile';
-import type { Locale } from '@/i18n/routing';
+import { site } from '@/content/site';
 
-type Props = { params: Promise<{ locale: string }> };
+export const metadata: Metadata = { title: 'Contact me' };
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale: locale as Locale, namespace: 'contact' });
-  return { title: t('title') };
-}
-
-export default async function ContactPage({ params }: Props) {
-  setRequestLocale((await params).locale as Locale);
-  const t = await getTranslations('contact');
-  const tCommon = await getTranslations('common');
-
+export default function ContactPage() {
   return (
     <section>
       <div className="container">
-        <h1 className="section-title mx-auto mb-8 text-center xl:mb-16">{t('title')}</h1>
+        <h1 className="section-title mx-auto mb-8 text-center xl:mb-16">Contact me</h1>
 
         <div className="grid grid-cols-1 gap-4 pt-12 xl:grid-cols-2">
           <div className="flex flex-col justify-center">
             <div className="mb-4 flex items-center gap-x-4 text-lg">
               <span className="bg-primary h-0.5 w-5" />
               <div>
-                {t('hello')}, <span className="text-primary text-2xl font-bold">{tCommon('name')}</span>
+                Say Hello with me, <span className="text-primary text-2xl font-bold">{site.name}</span>
               </div>
             </div>
-            <h2 className="h1 mb-8 max-w-lg">{t('heading')}</h2>
-            <p className="subtitle max-w-[400px]">{t('description')}</p>
+            <h2 className="h1 mb-8 max-w-lg">Contact with me for work together.</h2>
+            <p className="subtitle max-w-[400px]">
+              Thanks for stopping by. If you have something to share, suggest, or just want to chat, feel free to get in
+              touch with me through the following:
+            </p>
           </div>
 
           <div className="hidden w-full bg-[url(/contact/contact-illustration.svg)] bg-contain bg-center bg-no-repeat xl:flex" />

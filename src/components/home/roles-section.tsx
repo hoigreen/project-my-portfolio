@@ -1,18 +1,14 @@
-import { useLocale, useTranslations } from 'next-intl';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { roles } from '@/content/roles';
 import { cn } from '@/lib/utils';
 
 export function RolesSection() {
-  const t = useTranslations('roles');
-  const locale = useLocale();
-
   return (
     <section className="my-12 xl:mb-36">
       <div className="container">
         <div className="mb-24 flex flex-col items-center justify-center gap-4">
-          <h2 className="section-title mx-auto text-center">{t('title')}</h2>
-          <p className="text-center text-lg">{t('description')}</p>
+          <h2 className="section-title mx-auto text-center">My Roles</h2>
+          <p className="text-center text-lg">All roles I have been involved in with ambition and passion.</p>
         </div>
 
         <div className="grid grid-cols-1 justify-center gap-y-12 xl:grid-cols-2 xl:gap-x-8 xl:gap-y-24">
@@ -28,7 +24,7 @@ export function RolesSection() {
               </CardHeader>
               <CardContent className="text-center">
                 <CardTitle className="mb-8">{title}</CardTitle>
-                <CardDescription className="text-sm md:text-lg">{description[locale]}</CardDescription>
+                <CardDescription className="text-sm md:text-lg">{description}</CardDescription>
               </CardContent>
             </Card>
           ))}

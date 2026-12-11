@@ -1,6 +1,5 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
 import { useEffect, useRef, useState } from 'react';
 import { Document, Page, pdfjs } from 'react-pdf';
 import 'react-pdf/dist/Page/AnnotationLayer.css';
@@ -11,7 +10,6 @@ pdfjs.GlobalWorkerOptions.workerSrc = new URL('pdfjs-dist/build/pdf.worker.min.m
 const MAX_PAGE_WIDTH = 1000;
 
 export function CvDocument({ file }: { file: string }) {
-  const t = useTranslations('cv');
   const containerRef = useRef<HTMLDivElement>(null);
   const [numPages, setNumPages] = useState(0);
   const [width, setWidth] = useState<number>();
@@ -33,8 +31,8 @@ export function CvDocument({ file }: { file: string }) {
       <Document
         file={file}
         onLoadSuccess={({ numPages: total }) => setNumPages(total)}
-        loading={<p className="text-muted-foreground py-24 text-center">{t('loading')}</p>}
-        error={<p className="text-destructive py-24 text-center">{t('error')}</p>}
+        loading={<p className="text-muted-foreground py-24 text-center">Loading CV…</p>}
+        error={<p className="text-destructive py-24 text-center">The CV could not be displayed. You can still download it below.</p>}
         className="border-primary/40 flex flex-col items-center gap-4 overflow-hidden rounded-lg border py-4"
       >
         {width !== undefined &&

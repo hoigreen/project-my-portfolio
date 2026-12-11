@@ -1,9 +1,9 @@
 'use client';
 
 import { motion } from 'motion/react';
-import { useTranslations } from 'next-intl';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { navItems } from '@/content/navigation';
-import { Link, usePathname } from '@/i18n/navigation';
 import { cn } from '@/lib/utils';
 
 interface MainNavProps {
@@ -15,7 +15,6 @@ interface MainNavProps {
 }
 
 export function MainNav({ className, linkClassName, showIndicator = false, onNavigate }: MainNavProps) {
-  const t = useTranslations('nav');
   const pathname = usePathname();
 
   return (
@@ -40,7 +39,7 @@ export function MainNav({ className, linkClassName, showIndicator = false, onNav
                 className="bg-primary absolute top-full left-0 h-0.5 w-full rounded-full"
               />
             )}
-            {t(item.key)}
+            {item.label}
           </Link>
         );
       })}

@@ -1,7 +1,6 @@
 'use client';
 
 import { AlignJustify } from 'lucide-react';
-import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 import { SocialLinks } from '@/components/shared/social-links';
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
@@ -9,17 +8,16 @@ import { Logo } from './logo';
 import { MainNav } from './main-nav';
 
 export function MobileNav() {
-  const t = useTranslations('nav');
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
-      <SheetTrigger aria-label={t('openMenu')} className="cursor-pointer">
+      <SheetTrigger aria-label="Open menu" className="cursor-pointer">
         <AlignJustify />
       </SheetTrigger>
       <SheetContent>
-        <SheetTitle className="sr-only">{t('menu')}</SheetTitle>
+        <SheetTitle className="sr-only">Navigation menu</SheetTitle>
         <div className="flex h-full flex-col justify-between">
           <div className="flex flex-col items-center gap-y-8">
             <Logo onNavigate={close} />

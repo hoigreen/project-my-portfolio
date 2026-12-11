@@ -1,7 +1,7 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import { SocialLinks } from '@/components/shared/social-links';
-import { usePathname } from '@/i18n/navigation';
 import { cn } from '@/lib/utils';
 
 export function SiteFooter() {

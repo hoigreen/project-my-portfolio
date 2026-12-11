@@ -1,6 +1,5 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import type { Project } from '@/content/projects';
 import { ProjectCard } from './project-card';
@@ -8,8 +7,7 @@ import { ProjectCard } from './project-card';
 const ALL = 'all';
 
 export function ProjectGallery({ projects, categories }: { projects: Project[]; categories: string[] }) {
-  const t = useTranslations('projects');
-  const tabs = [{ value: ALL, label: t('all') }, ...categories.map((category) => ({ value: category, label: category }))];
+  const tabs = [{ value: ALL, label: 'All Projects' }, ...categories.map((category) => ({ value: category, label: category }))];
 
   return (
     <Tabs defaultValue={ALL} className="mb-24 xl:mb-48">

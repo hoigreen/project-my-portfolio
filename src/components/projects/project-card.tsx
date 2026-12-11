@@ -2,7 +2,6 @@
 
 import { Link2Icon } from 'lucide-react';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
 import { RiGithubFill } from 'react-icons/ri';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardHeader } from '@/components/ui/card';
@@ -12,8 +11,6 @@ const actionClassName =
   'bg-secondary flex size-[54px] scale-0 items-center justify-center rounded-full opacity-0 transition-all duration-300 group-hover:scale-100 group-hover:opacity-100 group-focus-within:scale-100 group-focus-within:opacity-100';
 
 export function ProjectCard({ project }: { project: Project }) {
-  const t = useTranslations('projects');
-
   return (
     <Card className="group relative h-[540px] overflow-hidden">
       <CardHeader className="p-0">
@@ -32,7 +29,7 @@ export function ProjectCard({ project }: { project: Project }) {
                 href={project.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={t('live', { name: project.name })}
+                aria-label={`Open ${project.name} website`}
                 className={actionClassName}
               >
                 <Link2Icon aria-hidden />
@@ -43,7 +40,7 @@ export function ProjectCard({ project }: { project: Project }) {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={t('source', { name: project.name })}
+                aria-label={`Open ${project.name} source code`}
                 className={actionClassName}
               >
                 <RiGithubFill size={24} aria-hidden />

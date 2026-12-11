@@ -1,5 +1,5 @@
 import { Download, Send } from 'lucide-react';
-import { useTranslations } from 'next-intl';
+import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { FaProjectDiagram } from 'react-icons/fa';
 import { RiArrowDownSLine, RiBriefcase4Fill } from 'react-icons/ri';
@@ -8,7 +8,6 @@ import { PortraitImage } from '@/components/shared/portrait-image';
 import { SocialLinks } from '@/components/shared/social-links';
 import { Button } from '@/components/ui/button';
 import { profile } from '@/content/profile';
-import { Link } from '@/i18n/navigation';
 import { cn } from '@/lib/utils';
 
 function StatBadge({ icon, value, label, className }: { icon: ReactNode; value: number; label: string; className?: string }) {
@@ -31,28 +30,28 @@ function StatBadge({ icon, value, label, className }: { icon: ReactNode; value: 
 }
 
 export function HeroSection() {
-  const t = useTranslations('hero');
-  const tCommon = useTranslations('common');
-
   return (
     <section className="relative bg-[url(/home/home-bg.png)] bg-cover bg-bottom bg-no-repeat py-12 xl:h-[84vh] xl:pt-28 dark:bg-none">
       <div className="container">
         <div className="flex justify-between gap-x-8">
           <div className="mx-auto flex max-w-[600px] flex-col justify-center text-center xl:mx-0 xl:text-left">
-            <p className="text-primary mb-4 text-sm font-semibold tracking-[4px] uppercase">{t('position')}</p>
-            <h1 className="h1 mb-4">{t('title')}</h1>
-            <p className="subtitle mx-auto max-w-[490px] pb-4 xl:mx-0 xl:mb-0">{t('description')}</p>
+            <p className="text-primary mb-4 text-sm font-semibold tracking-[4px] uppercase">Fullstack Web Developer</p>
+            <h1 className="h1 mb-4">Hello, my name is Truong Quoc Hoi</h1>
+            <p className="subtitle mx-auto max-w-[490px] pb-4 xl:mx-0 xl:mb-0">
+              Hello and welcome to my portfolio! I&apos;m a Fullstack Web Developer. Proficient in both front-end and
+              back-end technologies, I specialize in creating seamless and engaging user experiences.
+            </p>
 
             <div className="mx-auto mb-12 flex flex-col gap-3 md:flex-row xl:mx-0">
               <Button asChild>
                 <Link href="/contact">
-                  {t('contact')}
+                  Contact for work
                   <Send size={16} />
                 </Link>
               </Button>
               <Button asChild variant="secondary">
                 <a href={profile.cvPath} target="_blank" rel="noopener noreferrer">
-                  {t('cv')}
+                  Get My CV
                   <Download size={16} />
                 </a>
               </Button>
@@ -69,20 +68,20 @@ export function HeroSection() {
               className="absolute top-[12%] -left-20"
               icon={<RiBriefcase4Fill />}
               value={profile.stats.experienceYears}
-              label={t('experience')}
+              label="Year Of Experience"
             />
             <StatBadge
               className="absolute top-[76%] -right-6 min-[1560px]:-right-20"
               icon={<FaProjectDiagram />}
               value={profile.stats.projects}
-              label={t('projects')}
+              label="Projects"
             />
 
             <div className="absolute -top-1 -right-2 h-[500px] w-[500px] bg-[url(/home/shape-2-light.svg)] bg-no-repeat dark:bg-[url(/home/shape-2-dark.svg)]" />
 
             <PortraitImage
               src="/home/developer.png"
-              alt={tCommon('portraitAlt')}
+              alt="Portrait of Truong Quoc Hoi"
               sizes="510px"
               className="h-[462px] w-[510px] bg-[url(/home/shape-1.svg)]"
             />
@@ -91,7 +90,7 @@ export function HeroSection() {
       </div>
 
       <div
-        aria-label={t('scrollDown')}
+        aria-label="Scroll down"
         className="absolute bottom-12 left-1/2 hidden -translate-x-1/2 animate-bounce md:flex"
       >
         <RiArrowDownSLine className="text-primary text-3xl" aria-hidden />
