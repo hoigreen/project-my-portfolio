@@ -1,6 +1,7 @@
 export const site = {
-  name: 'Truong Quoc Hoi',
-  title: "HoiGreen's Portfolio",
+  name: 'Quoc Hoi Truong',
+  title: 'Quoc Hoi Truong',
   description:
-    'Portfolio of Truong Quoc Hoi (HoiGreen), a fullstack web developer building fast, seamless web experiences with React, Next.js and Node.js.',
+    'Quoc Hoi Truong is an M.Sc. researcher at the University of Information Technology, VNU-HCM, working on explainable, cost-sensitive machine learning for credit risk.',
+  url: 'https://research.hoigreen.cv',
 } as const;

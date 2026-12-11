@@ -11,6 +11,10 @@ const nextConfig: NextConfig = {
     return [
       { source: '/:locale(en|vi)', destination: '/', permanent: true },
       { source: '/:locale(en|vi)/:path*', destination: '/:path*', permanent: true },
+      // Routes of the previous portfolio layout (hoigreen.cv redirects here with paths kept).
+      { source: '/my-cv', destination: '/cv', permanent: true },
+      { source: '/projects', destination: '/research', permanent: true },
+      { source: '/contact', destination: '/', permanent: true },
     ];
   },
 };
