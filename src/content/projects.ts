@@ -1,6 +1,15 @@
+import type { StaticImageData } from 'next/image';
+import tscoutImage from '../../public/project/tscout.png';
+import heydevsImage from '../../public/project/heydevs.png';
+import souldevImage from '../../public/project/souldev.png';
+import shoptechImage from '../../public/project/1.png';
+import tinhBanCoffeeImage from '../../public/project/2.png';
+import biddingImage from '../../public/project/3.png';
+
 export interface Project {
   slug: string;
-  image: string;
+  /** Statically imported so Next.js knows its intrinsic size. */
+  image: StaticImageData;
   /** Tech-stack label used by the category filter on the projects page. */
   category: string;
   name: string;
@@ -14,7 +23,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     slug: 'tscout',
-    image: '/project/tscout.png',
+    image: tscoutImage,
     category: 'NextJS + ReactJS',
     name: 'Tscout',
     featured: true,
@@ -29,7 +38,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'heydevs',
-    image: '/project/heydevs.png',
+    image: heydevsImage,
     category: 'NextJS',
     name: 'HeyDevs',
     featured: true,
@@ -45,7 +54,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'souldev',
-    image: '/project/souldev.png',
+    image: souldevImage,
     category: 'NextJS + NodeJS',
     name: 'SoulDev',
     featured: true,
@@ -63,7 +72,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'shoptech',
-    image: '/project/1.png',
+    image: shoptechImage,
     category: 'ReactJS + NodeJS',
     name: 'ShopTECH',
     link: 'https://shoptech.website/',
@@ -78,7 +87,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'tinh-ban-coffee',
-    image: '/project/2.png',
+    image: tinhBanCoffeeImage,
     category: '.NET Framework',
     name: 'Tinh Ban Coffee',
     github: 'https://github.com/hoigreen/project-coffee-shop-management-ado-dotnet',
@@ -92,7 +101,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'realtime-bidding',
-    image: '/project/3.png',
+    image: biddingImage,
     category: 'ReactJS',
     name: 'Real-time Bidding Product Website',
     link: 'https://bidding-page.vercel.app/',

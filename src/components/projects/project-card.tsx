@@ -7,18 +7,24 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardHeader } from '@/components/ui/card';
 import type { Project } from '@/content/projects';
 
+const IMAGE_WIDTH = 247;
+
 const actionClassName =
   'bg-secondary flex size-[54px] scale-0 items-center justify-center rounded-full opacity-0 transition-all duration-300 group-hover:scale-100 group-hover:opacity-100 group-focus-within:scale-100 group-focus-within:opacity-100';
 
 export function ProjectCard({ project }: { project: Project }) {
+  const imageHeight = Math.round((IMAGE_WIDTH * project.image.height) / project.image.width);
+
   return (
     <Card className="group relative h-[540px] overflow-hidden">
       <CardHeader className="p-0">
         <div className="dark:bg-secondary relative flex h-[300px] w-full items-center justify-center overflow-hidden rounded-lg bg-green-50 xl:bg-[url(/project/project-bg-light.png)] xl:bg-[110%] xl:bg-no-repeat dark:xl:bg-[url(/project/project-bg-dark.png)]">
           <Image
             src={project.image}
-            width={247}
-            height={250}
+            width={IMAGE_WIDTH}
+            height={imageHeight}
+            // Explicit CSS size (Tailwind's base styles set `height: auto`) so lazy loading can reserve the space.
+            style={{ width: IMAGE_WIDTH, height: imageHeight }}
             alt=""
             className="absolute bottom-1 shadow-2xl"
           />
